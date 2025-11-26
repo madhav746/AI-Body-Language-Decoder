@@ -1,0 +1,26 @@
+# --- SYSTEM FILES ---
+.DS_Store
+
+# --- PYTHON VENV ---
+venv/
+.venv/
+__pycache__/
+
+# --- DATASET (Block specific folders) ---
+body languagedataset/
+BodyLanguageDataset/
+BodyLanguageProject/
+
+# --- BLOCK ALL LARGE MEDIA FILES (The Safety Net) ---
+*.mp4
+*.flv
+*.avi
+*.mov
+*.zip
+
+# --- BLOCK MODEL WEIGHTS ---
+*.pth
+
+# --- IDE SETTINGS ---
+.idea/
+.vscode/
